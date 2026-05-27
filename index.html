@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Ký Ức Thanh Xuân</title>
+
+  <!-- CSS -->
+
+  <link rel="stylesheet"
+  href="css/style.css">
+
+  <!-- FONT -->
+
+  <link rel="preconnect"
+  href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@700&family=Dancing+Script:wght@700&display=swap"
+  rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- NHẠC -->
+
+  <audio autoplay loop id="bgMusic">
+
+    <source src="audio/musicback.mp3"
+    type="audio/mp3">
+
+  </audio>
+
+  <!-- NAVBAR -->
+
+  <nav>
+
+    <h2>✦ Ký Ức Thanh Xuân</h2>
+
+    <ul>
+
+      <li><a href="#home">Trang Chủ</a></li>
+
+      <li><a href="#timeline">Hành Trình</a></li>
+
+      <li><a href="#members">Thành Viên</a></li>
+
+      <li><a href="#album">Album</a></li>
+
+      <li><a href="#video">Video</a></li>
+
+    </ul>
+
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero"
+  id="home">
+
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+      <p class="sub">
+        Trung Biên Phiên Dịch K246 • T7/2025 - T4/2026
+      </p>
+
+      <h1>
+
+        Ký Ức
+
+        <span>Thanh Xuân</span>
+
+      </h1>
+
+      <p>
+        Nơi lưu giữ những ký ức đẹp nhất
+        của tuổi học trò.
+      </p>
+
+      <a href="#timeline"
+      class="btn">
+
+        Khám Phá
+
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- COUNTDOWN -->
+
+  <section class="countdown">
+
+    <h2>
+      Đếm Ngược Ngày Chia Tay
+    </h2>
+
+    <div class="timer">
+
+      <div class="box">
+
+        <h3 id="days">00</h3>
+
+        <span>Ngày</span>
+
+      </div>
+
+      <div class="box">
+
+        <h3 id="hours">00</h3>
+
+        <span>Giờ</span>
+
+      </div>
+
+      <div class="box">
+
+        <h3 id="minutes">00</h3>
+
+        <span>Phút</span>
+
+      </div>
+
+      <div class="box">
+
+        <h3 id="seconds">00</h3>
+
+        <span>Giây</span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- TIMELINE -->
+
+  <section id="timeline">
+
+    <div class="title">
+
+      <h2>
+
+        8 Tháng
+
+        <span>Thanh Xuân</span>
+
+      </h2>
+
+      <p>
+        Hành trình đầy cảm xúc.
+      </p>
+
+    </div>
+
+    <div class="timeline">
+
+      <!-- Những ngày đầu -->
+
+      <div class="timeline-item left">
+
+        <div class="content">
+
+          <h3>Những ngày đầu • T7/2025 </h3>
+
+          <p>
+            Những ngày đầu bỡ ngỡ bước vào lớp.
+          </p>
+
+          <img src="image/bd.jpg">
+
+        </div>
+
+      </div>
+
+      <!-- Khi đã quen nhau -->
+
+      <div class="timeline-item right">
+
+        <div class="content">
+
+          <h3>Khi đã quen nhau •  T8 9 10 11 12/2025 </h3>
+
+          <p>
+            Khoảng thời gian đẹp nhất cùng bạn bè.
+          </p>
+
+          <img src="image/giua.jpg">
+
+        </div>
+
+      </div>
+
+      <!-- Khi sắp phải chia xa -->
+
+      <div class="timeline-item left">
+
+        <div class="content">
+
+          <h3>Khi sắp phải chia xa• T1 2 3 4/2026 </h3>
+
+          <p>
+            Những ngày cuối cấp đầy cảm xúc.
+          </p>
+
+          <img src="image/kt.jpg">
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- THÀNH VIÊN -->
+
+  <section id="members">
+
+    <div class="title">
+
+      <h2>
+
+        Thành Viên
+
+        <span>Lớp Trung K246 </span>
+
+      </h2>
+
+      <p>
+        Những người đã tạo nên thanh xuân.
+      </p>
+
+    </div>
+
+    <div class="member-wrapper">
+
+      <!-- NÚT TRÁI -->
+
+      <button class="slider-btn prev"
+      onclick="slideLeft()">
+
+        ❮
+
+      </button>
+
+      <!-- SLIDER -->
+
+      <div class="member-slider"
+      id="memberSlider">
+
+        
+        <div class="member-card">
+
+          <img src="image/cnhang.jpg">
+
+          <div class="member-info">
+
+            <h3>Triệu Mỹ Hằng</h3>
+
+            <p>Đại Sứ Vị Tha 😴</p>
+
+          </div>
+
+        </div>
+
+        <div class="member-card">
+
+          <img src="image/cquynh.jpg">
+
+          <div class="member-info">
+
+            <h3>Cô Như Quỳnh</h3>
+
+            <p>Chiến Thần Diệt Lười+Máy Đo Độ Cứng Của Trán</p>
+
+          </div>
+
+        </div>
+        <div class="member-card">
+
+          <img src="image/chang.jpg">
+
+          <div class="member-info">
+
+            <h3>Cô Hằng </h3>
+
+            <p>Chiến Thần Diệt Lười+Máy Đo Độ Cứng Của Trán</p>
+
+          </div>
+
+        </div>
+        <div class="member-card">
+
+          <img src="image/cchi.jpg">
+
+          <div class="member-info">
+
+            <h3>Cô Chi</h3>
+
+            <p>Kẻ Thao Túng Điểm Số</p>
+
+          </div>
+           </div>
+
+
+          <div class="member-card">
+
+          <img src="image/huong.jpg">
+
+          <div class="member-info">
+
+            <h3>Trần Thị Thu Hương</h3>
+
+            <p>Lớp trưởng toàn năng</p>
+
+          </div>
+
+        </div>
+
+        <div class="member-card">
+
+          <img src="image/hoa.jpg">
+
+          <div class="member-info">
+
+            <h3>Nguyễn Thị Phương Hoa</h3>
+
+            <p>Team ngủ 😴</p>
+
+          </div>
+
+        </div>
+
+        <div class="member-card">
+
+          <img src="image/han.jpg">
+
+          <div class="member-info">
+
+            <h3>Sùng Thị Thuý Hân</h3>
+
+            <p>Học bá ✨</p>
+
+          </div>
+
+        </div>
+
+        <div class="member-card">
+
+          <img src="image/thinh.jpg">
+
+          <div class="member-info">
+
+            <h3>Dương Văn Thịnh</h3>
+
+            <p>Chúa tấu hài 😂</p>
+
+          </div>
+
+        </div>
+
+        <div class="member-card">
+
+          <img src="image/tthao.jpg">
+
+          <div class="member-info">
+
+            <h3>Nguyễn Thị Thu Thảo</h3>
+
+            <p>Team sống ảo 📸</p>
+
+          </div>
+
+        </div>
+
+        <div class="member-card">
+
+          <img src="image/the.jpg">
+
+          <div class="member-info">
+
+            <h3>Triệu Mạnh Thế</h3>
+
+            <p>Chúa Tể Cao Su 📚</p>
+
+          </div>
+
+        </div>
+        <div class="member-card">
+
+          <img src="image/nu.jpg">
+
+          <div class="member-info">
+
+            <h3>Hoàng Hoài Nụ</h3>
+
+            <p>Học Muội Toàn Năng 📚</p>
+
+          </div>
+
+        </div>
+        <div class="member-card">
+
+          <img src="image/dung.jpg">
+
+          <div class="member-info">
+
+            <h3>Tăng Thị Dung</h3>
+
+            <p>Bậc Thầy Tàng Hình 📚</p>
+
+          </div>
+
+        </div>
+        <div class="member-card">
+
+          <img src="image/giang.jpg">
+
+          <div class="member-info">
+
+            <h3>Đàm Trường Giang</h3>
+
+            <p>Đạo Diễn Oscar 📚</p>
+
+          </div>
+
+        </div>
+        <div class="member-card">
+
+          <img src="image/ngan.jpg">
+
+          <div class="member-info">
+
+            <h3>Đồng Thúy Hạnh</h3>
+
+            <p>Trưởng Ban Phát Thanh📚</p>
+
+          </div>
+
+        </div>
+        <div class="member-card">
+
+          <img src="image/hthao.jpg">
+
+          <div class="member-info">
+
+            <h3>Hoàng Văn Thảo</h3>
+
+            <p>Kẻ Đùa Với Deadline 📚</p>
+
+          </div>
+
+        </div>
+        <div class="member-card">
+
+          <img src="image/nquynh.jpg">
+
+          <div class="member-info">
+
+            <h3>Nông Ngọc Quỳnh</h3>
+
+            <p>Cú Quay Xe Khét Lẹt 📚</p>
+
+          </div>
+
+        </div>
+        <div class="member-card">
+
+          <img src="image/ly.jpg">
+
+          <div class="member-info">
+
+            <h3>Bàng Thị Ly</h3>
+
+            <p>Bậc Thầy Tàng Hình 📚</p>
+
+          </div>
+
+        </div>
+        <div class="member-card">
+
+          <img src="image/minh.jpg">
+
+          <div class="member-info">
+
+            <h3>Dương Thị Minh</h3>
+
+            <p>Chúa Tể Giấu Nghề 📚</p>
+
+          </div>
+
+        </div>
+        <div class="member-card">
+
+          <img src="image/huyen.jpg">
+
+          <div class="member-info">
+
+            <h3>Lục Thị Thanh Huyền</h3>
+
+            <p>Chúa Tể Khép Kín 📚</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- NÚT PHẢI -->
+
+      <button class="slider-btn next"
+      onclick="slideRight()">
+
+        ❯
+
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- ALBUM -->
+
+  <section id="album">
+
+    <div class="title">
+
+      <h2>
+
+        Album
+
+        <span>Ký Ức</span>
+
+      </h2>
+
+      <p>
+        Những khoảnh khắc không thể nào quên.
+      </p>
+
+    </div>
+
+    <div class="album-wrapper">
+
+  <div class="album-slider">
+
+    <div class="album-card">
+      <img src="image/1.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/2.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/3.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/4.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/5.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/6.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/7.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/8.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/9.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/10.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/11.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/12.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/13.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/14.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/15.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/16.jpg">
+    </div>
+     <div class="album-card">
+      <img src="image/17.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/18.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/19.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/20.jpg">
+    </div>
+     <div class="album-card">
+      <img src="image/21.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/22.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/23.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/24.jpg">
+    </div>
+     <div class="album-card">
+      <img src="image/25.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/26.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/28.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/29.jpg">
+    </div>
+     <div class="album-card">
+      <img src="image/30.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/31.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/32.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/33.jpg">
+    </div>
+     <div class="album-card">
+      <img src="image/34.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/36.jpg">
+    </div>
+
+    <div class="album-card">
+      <img src="image/35.jpg">
+    </div>
+
+  </div>
+
+</div>
+
+    </div>
+
+  </section>
+
+  <!-- VIDEO -->
+
+  <section id="video"
+  class="video-section">
+
+    <div class="title">
+
+      <h2>
+
+        Video
+
+        <span>Kỷ Niệm</span>
+
+      </h2>
+
+      <p>
+        Những khoảnh khắc không thể quên.
+      </p>
+
+    </div>
+
+    <div class="video-box">
+
+      <video controls loop id="memoryVideo">
+
+        <source src="video/121.mp4"
+        type="video/mp4">
+
+      </video>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <h2>Ký Ức Thanh Xuân</h2>
+
+    <p>
+      Cảm ơn vì đã cùng nhau tạo nên
+      một thanh xuân thật đẹp.
+    </p>
+
+  </footer>
+
+  <!-- JS -->
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
